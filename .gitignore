@@ -34,3 +34,19 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Environment files
+.env
+.env.local
+contracts/.env
+frontend/.env.local
+
+# Dependencies  
+node_modules/
+contracts/node_modules/
+frontend/node_modules/
+
+# Build outputs
+frontend/.next/
+contracts/artifacts/
+contracts/cache/
