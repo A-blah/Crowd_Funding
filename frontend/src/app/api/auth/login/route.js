@@ -1,8 +1,8 @@
 import { NextResponse } from 'next/server';
 import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
-import connectDB from '../../../../lib/mongoose';
-import User from '../../../../lib/models/User';
+import connectDB from '@lib/mongoose';
+import User from '@lib/models/User';
 
 export async function POST(request) {
   try {
